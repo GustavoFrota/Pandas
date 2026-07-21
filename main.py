@@ -15,3 +15,7 @@ print(df)
 print("-----------------------------------------")
 #Selecionando coluna Nome
 print(df["Nome"])
+
+print("-----------------------------------------")
+#Selecionando mais de uma coluna
+print(df[["Nome", "Idade"]])
