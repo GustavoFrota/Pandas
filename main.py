@@ -12,10 +12,12 @@ dados = {
 df = pd.DataFrame(dados)
 print(df)
 
-print("-----------------------------------------")
+print("-" * 40)
 #Selecionando coluna Nome
 print(df["Nome"])
 
-print("-----------------------------------------")
+print("-" * 40)
 #Selecionando mais de uma coluna
 print(df[["Nome", "Idade"]])
+
+print(df.info())
