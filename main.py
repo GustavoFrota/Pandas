@@ -19,5 +19,3 @@ print(df["Nome"])
 print("-" * 40)
 #Selecionando mais de uma coluna
 print(df[["Nome", "Idade"]])
-
-print(df.info())
