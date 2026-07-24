@@ -32,3 +32,14 @@ dframe = pd.DataFrame(dados_2)
 
 dframe["Idade"] = dframe["Idade"].fillna(0) #É utilizado para preencher valores ausentes.
 print(dframe)
+
+print("-" * 40)
+#Removendo linhas duplicadas
+dados_3 = {
+    "Nome": ["Ana", "João", "Ana", "Maria"],
+    "Idade": [20, 22, 20, 21]
+}
+
+dtframe = pd.DataFrame(dados_3)
+dtframe = dtframe.drop_duplicates()
+print(dtframe)
