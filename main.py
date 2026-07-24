@@ -19,3 +19,16 @@ print(df["Nome"])
 print("-" * 40)
 #Selecionando mais de uma coluna
 print(df[["Nome", "Idade"]])
+
+print("-" * 40)
+#Utilizando fillna
+dados_2 = {
+    "Nome": ["Ana", "João", "Maria", "Pedro"],
+    "Idade": [20, None, 22, None],
+    "Curso": ["ADS", "SI", None, "CC"]
+}
+
+dframe = pd.DataFrame(dados_2)
+
+dframe["Idade"] = dframe["Idade"].fillna(0) #É utilizado para preencher valores ausentes.
+print(dframe)
