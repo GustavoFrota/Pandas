@@ -41,5 +41,5 @@ dados_3 = {
 }
 
 dtframe = pd.DataFrame(dados_3)
-dtframe = dtframe.drop_duplicates()
+dtframe = dtframe.drop_duplicates(subset=["Nome"], keep="last")
 print(dtframe)
