@@ -43,3 +43,19 @@ dados_3 = {
 dtframe = pd.DataFrame(dados_3)
 dtframe = dtframe.drop_duplicates(subset=["Nome"], keep="last")
 print(dtframe)
+
+print("-" * 40)
+#Criando coluna utilizando função
+Dados_4 = {
+    "Idade": [15, 22, 30, 17]
+}
+
+def classificar_idade(idade):
+    if idade >=18:
+        return "Maior de idade"
+    else:
+        return "Menor de idade"
+
+idade_dataframe = pd.DataFrame(Dados_4)
+idade_dataframe["Categoria"] = idade_dataframe["Idade"].apply(classificar_idade)
+print(idade_dataframe)
