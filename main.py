@@ -71,3 +71,15 @@ dados_5 = {
 locframe = pd.DataFrame(dados_5, index=["P1", "P2", "P3", "P4"])
 print(locframe)
 print(locframe.loc["P1"])
+
+print("-" * 40)
+#Utilizando .iloc
+dados_6 = {
+    "Nome" : ["Ana", "Bruno", "Carlos"],
+    "Idade" : [30, 25, 35],
+    "Estado" : ["SP", "RJ", "BH"]
+}
+
+ilocframe = pd.DataFrame(dados_6)
+print(ilocframe)
+print(ilocframe.iloc[1, 0]) #Nome
