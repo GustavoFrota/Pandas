@@ -46,7 +46,7 @@ print(dtframe)
 
 print("-" * 40)
 #Criando coluna utilizando função
-Dados_4 = {
+dados_4 = {
     "Idade": [15, 22, 30, 17]
 }
 
@@ -56,6 +56,17 @@ def classificar_idade(idade):
     else:
         return "Menor de idade"
 
-idade_dataframe = pd.DataFrame(Dados_4)
+idade_dataframe = pd.DataFrame(dados_4)
 idade_dataframe["Categoria"] = idade_dataframe["Idade"].apply(classificar_idade)
 print(idade_dataframe)
+
+print("-" * 40)
+
+dados_5 = {
+    "Produto" : ["Notebook", "Mouse", "Teclado", "Monitor"],
+    "Preço" : [3500, 80, 150, 900],
+    "Estoque" : [10, 50, 30, 15]
+}
+
+locframe = pd.DataFrame(dados_5, index=["P1", "P2", "P3", "P4"])
+print(locframe)
