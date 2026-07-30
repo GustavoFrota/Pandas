@@ -61,7 +61,7 @@ idade_dataframe["Categoria"] = idade_dataframe["Idade"].apply(classificar_idade)
 print(idade_dataframe)
 
 print("-" * 40)
-
+#Utilizando .loc
 dados_5 = {
     "Produto" : ["Notebook", "Mouse", "Teclado", "Monitor"],
     "Preço" : [3500, 80, 150, 900],
@@ -70,3 +70,4 @@ dados_5 = {
 
 locframe = pd.DataFrame(dados_5, index=["P1", "P2", "P3", "P4"])
 print(locframe)
+print(locframe.loc["P1"])
