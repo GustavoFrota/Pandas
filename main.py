@@ -83,3 +83,16 @@ dados_6 = {
 ilocframe = pd.DataFrame(dados_6)
 print(ilocframe)
 print(ilocframe.iloc[1, 0]) #Nome
+
+print("-" * 40)
+
+#Utilizando groupby
+dados_7 = {
+    "Departamento": ["TI", "TI", "RH", "RH", "Vendas", "Vendas"],
+    "Funcionário" : ["Ana", "João", "Maria", "Carlos", "Pedro", "Lucas"],
+    "Salário" : [5000, 6000, 4500, 4800, 5500, 7000],
+    "Idade": [25, 30, 28, 35, 29, 40]
+}
+
+groupframe = pd.DataFrame(dados_7)
+print(groupframe.groupby("Departamento")["Salário"].mean())
