@@ -82,6 +82,7 @@ dados_6 = {
 
 ilocframe = pd.DataFrame(dados_6)
 print(ilocframe)
+print("-" * 40)
 print(ilocframe.iloc[1, 0]) #Nome
 
 print("-" * 40)
@@ -95,4 +96,6 @@ dados_7 = {
 }
 
 groupframe = pd.DataFrame(dados_7)
-print(groupframe.groupby("Departamento")["Salário"].mean())
+print(groupframe.groupby("Departamento")["Salário"].mean()) #Média por grupo
+print("-" * 40)
+print(groupframe.groupby("Departamento")["Salário"].sum()) #Soma por grupo
