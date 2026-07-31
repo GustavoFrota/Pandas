@@ -96,6 +96,10 @@ dados_7 = {
 }
 
 groupframe = pd.DataFrame(dados_7)
-print(groupframe.groupby("Departamento")["Salário"].mean()) #Média por grupo
+Media_Grupo = groupframe.groupby("Departamento")["Salário"].mean()
+print(Media_Grupo)
+#print(groupframe.groupby("Departamento")["Salário"].mean()) Média por grupo
 print("-" * 40)
-print(groupframe.groupby("Departamento")["Salário"].sum()) #Soma por grupo
+Soma_Grupo = groupframe.groupby("Departamento")["Salário"].sum()
+print(Soma_Grupo)
+#print(groupframe.groupby("Departamento")["Salário"].sum()) Soma por grupo
