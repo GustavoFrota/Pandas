@@ -7,4 +7,7 @@ dados = {
 }
 
 df = pd.DataFrame(dados)
-print(df)
+
+df.to_excel('Clientes.xlsx', index=False)
+
+print('Arquivo Excel criado com sucesso!')
